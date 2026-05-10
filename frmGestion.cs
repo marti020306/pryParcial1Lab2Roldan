@@ -69,5 +69,11 @@ namespace pryParcial1Lab2Roldan
 
 
         }
+
+        private void lnkDatos_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            frmDatosAlumno frm = new frmDatosAlumno();
+            frm.ShowDialog();
+        }
     }
 }

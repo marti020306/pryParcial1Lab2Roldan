@@ -42,6 +42,7 @@
             this.lblCantidad = new System.Windows.Forms.Label();
             this.lblTitulo2 = new System.Windows.Forms.Label();
             this.lblTotal = new System.Windows.Forms.Label();
+            this.lnkDatos = new System.Windows.Forms.LinkLabel();
             ((System.ComponentModel.ISupportInitialize)(this.dgvArticulos)).BeginInit();
             this.SuspendLayout();
             // 
@@ -168,11 +169,23 @@
             this.lblTotal.Size = new System.Drawing.Size(100, 23);
             this.lblTotal.TabIndex = 8;
             // 
+            // lnkDatos
+            // 
+            this.lnkDatos.AutoSize = true;
+            this.lnkDatos.Location = new System.Drawing.Point(634, 58);
+            this.lnkDatos.Name = "lnkDatos";
+            this.lnkDatos.Size = new System.Drawing.Size(118, 16);
+            this.lnkDatos.TabIndex = 9;
+            this.lnkDatos.TabStop = true;
+            this.lnkDatos.Text = "Datos Del Alumno ";
+            this.lnkDatos.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.lnkDatos_LinkClicked);
+            // 
             // frmGestion
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 474);
+            this.Controls.Add(this.lnkDatos);
             this.Controls.Add(this.lblTotal);
             this.Controls.Add(this.lblTitulo2);
             this.Controls.Add(this.lblCantidad);
@@ -208,6 +221,7 @@
         private System.Windows.Forms.Label lblCantidad;
         private System.Windows.Forms.Label lblTitulo2;
         private System.Windows.Forms.Label lblTotal;
+        private System.Windows.Forms.LinkLabel lnkDatos;
     }
 }
 
