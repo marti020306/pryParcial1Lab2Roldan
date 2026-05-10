@@ -183,6 +183,7 @@
             this.Controls.Add(this.btnConsultar);
             this.Controls.Add(this.lblRubro);
             this.Name = "frmGestion";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Gestion De Productos";
             this.Load += new System.EventHandler(this.frmGestion_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvArticulos)).EndInit();
