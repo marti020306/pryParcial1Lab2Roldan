@@ -53,14 +53,19 @@ namespace pryParcial1Lab2Roldan
 
         private void btnExportar_Click(object sender, EventArgs e)
         {
+            if (cmbRubros.SelectedIndex == -1)
+            {
+                MessageBox.Show(
+                    "Primero seleccione un rubro");
+
+                return;
+            }
+
             clsArchivo x = new clsArchivo();
-
             x.NomArchivo = "EXPORTADO.csv";
-
             x.Exportar(dgvArticulos, x.NomArchivo);
-
-            MessageBox.Show(
-                "Los artículos fueron exportados");
+            MessageBox.Show( "Los artículos fueron exportados");
+               
 
 
         }

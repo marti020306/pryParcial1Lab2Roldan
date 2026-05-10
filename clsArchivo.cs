@@ -89,6 +89,8 @@ namespace pryParcial1Lab2Roldan
 
         }
 
+       
+
         //Listar 
 
         public void ListarArticulos(DataGridView Grilla, string RubroSeleccionado, Label lblCantidad, Label lblTotal)
