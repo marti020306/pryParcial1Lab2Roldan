@@ -50,17 +50,19 @@
             // 
             this.lblRubro.AutoSize = true;
             this.lblRubro.Font = new System.Drawing.Font("Arial Narrow", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRubro.Location = new System.Drawing.Point(35, 56);
+            this.lblRubro.Location = new System.Drawing.Point(26, 46);
+            this.lblRubro.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblRubro.Name = "lblRubro";
-            this.lblRubro.Size = new System.Drawing.Size(57, 22);
+            this.lblRubro.Size = new System.Drawing.Size(44, 17);
             this.lblRubro.TabIndex = 0;
             this.lblRubro.Text = "Rubro: ";
             // 
             // btnConsultar
             // 
-            this.btnConsultar.Location = new System.Drawing.Point(350, 58);
+            this.btnConsultar.Location = new System.Drawing.Point(262, 47);
+            this.btnConsultar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnConsultar.Name = "btnConsultar";
-            this.btnConsultar.Size = new System.Drawing.Size(75, 23);
+            this.btnConsultar.Size = new System.Drawing.Size(56, 19);
             this.btnConsultar.TabIndex = 1;
             this.btnConsultar.Text = "Consultar";
             this.btnConsultar.UseVisualStyleBackColor = true;
@@ -68,9 +70,10 @@
             // 
             // btnExportar
             // 
-            this.btnExportar.Location = new System.Drawing.Point(490, 58);
+            this.btnExportar.Location = new System.Drawing.Point(368, 47);
+            this.btnExportar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnExportar.Name = "btnExportar";
-            this.btnExportar.Size = new System.Drawing.Size(75, 23);
+            this.btnExportar.Size = new System.Drawing.Size(56, 19);
             this.btnExportar.TabIndex = 2;
             this.btnExportar.Text = "Exportar";
             this.btnExportar.UseVisualStyleBackColor = true;
@@ -85,11 +88,12 @@
             this.Column3,
             this.Column4,
             this.Column5});
-            this.dgvArticulos.Location = new System.Drawing.Point(39, 114);
+            this.dgvArticulos.Location = new System.Drawing.Point(29, 93);
+            this.dgvArticulos.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.dgvArticulos.Name = "dgvArticulos";
             this.dgvArticulos.RowHeadersWidth = 51;
             this.dgvArticulos.RowTemplate.Height = 24;
-            this.dgvArticulos.Size = new System.Drawing.Size(696, 264);
+            this.dgvArticulos.Size = new System.Drawing.Size(522, 214);
             this.dgvArticulos.TabIndex = 3;
             // 
             // Column1
@@ -130,51 +134,57 @@
             // cmbRubros
             // 
             this.cmbRubros.FormattingEnabled = true;
-            this.cmbRubros.Location = new System.Drawing.Point(98, 57);
+            this.cmbRubros.Location = new System.Drawing.Point(74, 46);
+            this.cmbRubros.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.cmbRubros.Name = "cmbRubros";
-            this.cmbRubros.Size = new System.Drawing.Size(143, 24);
+            this.cmbRubros.Size = new System.Drawing.Size(108, 21);
             this.cmbRubros.TabIndex = 4;
             // 
             // lblTitulo1
             // 
             this.lblTitulo1.AutoSize = true;
-            this.lblTitulo1.Location = new System.Drawing.Point(36, 424);
+            this.lblTitulo1.Location = new System.Drawing.Point(27, 344);
+            this.lblTitulo1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTitulo1.Name = "lblTitulo1";
-            this.lblTitulo1.Size = new System.Drawing.Size(193, 16);
+            this.lblTitulo1.Size = new System.Drawing.Size(154, 13);
             this.lblTitulo1.TabIndex = 5;
             this.lblTitulo1.Text = "Cantidad De Articulos Listados:";
             // 
             // lblCantidad
             // 
             this.lblCantidad.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.lblCantidad.Location = new System.Drawing.Point(235, 423);
+            this.lblCantidad.Location = new System.Drawing.Point(176, 344);
+            this.lblCantidad.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblCantidad.Name = "lblCantidad";
-            this.lblCantidad.Size = new System.Drawing.Size(100, 23);
+            this.lblCantidad.Size = new System.Drawing.Size(75, 19);
             this.lblCantidad.TabIndex = 6;
             // 
             // lblTitulo2
             // 
             this.lblTitulo2.AutoSize = true;
-            this.lblTitulo2.Location = new System.Drawing.Point(460, 424);
+            this.lblTitulo2.Location = new System.Drawing.Point(345, 344);
+            this.lblTitulo2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTitulo2.Name = "lblTitulo2";
-            this.lblTitulo2.Size = new System.Drawing.Size(41, 16);
+            this.lblTitulo2.Size = new System.Drawing.Size(34, 13);
             this.lblTitulo2.TabIndex = 7;
             this.lblTitulo2.Text = "Total:";
             // 
             // lblTotal
             // 
             this.lblTotal.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.lblTotal.Location = new System.Drawing.Point(520, 423);
+            this.lblTotal.Location = new System.Drawing.Point(390, 344);
+            this.lblTotal.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTotal.Name = "lblTotal";
-            this.lblTotal.Size = new System.Drawing.Size(100, 23);
+            this.lblTotal.Size = new System.Drawing.Size(75, 19);
             this.lblTotal.TabIndex = 8;
             // 
             // lnkDatos
             // 
             this.lnkDatos.AutoSize = true;
-            this.lnkDatos.Location = new System.Drawing.Point(634, 58);
+            this.lnkDatos.Location = new System.Drawing.Point(476, 47);
+            this.lnkDatos.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lnkDatos.Name = "lnkDatos";
-            this.lnkDatos.Size = new System.Drawing.Size(118, 16);
+            this.lnkDatos.Size = new System.Drawing.Size(95, 13);
             this.lnkDatos.TabIndex = 9;
             this.lnkDatos.TabStop = true;
             this.lnkDatos.Text = "Datos Del Alumno ";
@@ -182,9 +192,9 @@
             // 
             // frmGestion
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 474);
+            this.ClientSize = new System.Drawing.Size(600, 385);
             this.Controls.Add(this.lnkDatos);
             this.Controls.Add(this.lblTotal);
             this.Controls.Add(this.lblTitulo2);
@@ -195,9 +205,11 @@
             this.Controls.Add(this.btnExportar);
             this.Controls.Add(this.btnConsultar);
             this.Controls.Add(this.lblRubro);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "frmGestion";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Gestion De Productos";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.frmGestion_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvArticulos)).EndInit();
             this.ResumeLayout(false);
