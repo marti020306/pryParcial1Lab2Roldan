@@ -63,7 +63,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(179, 23);
             this.label3.TabIndex = 2;
-            this.label3.Text = "1°Instancia Evaluativa";
+            this.label3.Text = "2°Instancia Evaluativa";
             // 
             // label4
             // 
